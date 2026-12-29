@@ -1,0 +1,149 @@
+{
+ "checks": [
+  {
+   "name": "Tanzil text (with pause signs) matches its published SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tanzil metadata matches its published SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Second Tanzil copy matches its published SHA-256",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "wbw.tgz matches the npm registry integrity hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "kfgqpc.tgz matches the npm registry integrity hash",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Metadata: 114 surahs, 30 juz, 604 pages",
+   "ok": true,
+   "detail": "114/30/604"
+  },
+  {
+   "name": "Arabic text has 114 surahs and 6,236 ayahs",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Every ayah is present, in order, with the counts in Tanzil metadata",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Tanzil copyright notice is intact",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Identical to the second Tanzil 1.1 copy (ignoring pause signs)",
+   "ok": true,
+   "detail": "0 differences"
+  },
+  {
+   "name": "The 4 words shown as the basmala header really are the basmala (112 surahs)",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Letters agree with the King Fahd Complex (KFGQPC) Hafs text in every ayah",
+   "ok": true,
+   "detail": "0 differences"
+  },
+  {
+   "name": "Basmeih (Malay): all 6,236 ayahs present and non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Basmeih (Malay): same words as a second copy",
+   "ok": true,
+   "detail": "0 differences"
+  },
+  {
+   "name": "Saheeh International (English): all 6,236 ayahs present and non-empty",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Saheeh International (English): same words as a second copy",
+   "ok": true,
+   "detail": "0 differences"
+  },
+  {
+   "name": "114 romanised surah names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "Word meanings and grammar line up with the Arabic words in every ayah",
+   "ok": true,
+   "detail": "77,429 words "
+  },
+  {
+   "name": "Each grammar entry spells the same word as the Quran text at that position",
+   "ok": true,
+   "detail": "0 mismatches, 2 reviewed spelling variants "
+  }
+ ],
+ "inputsRecorded": {
+  "tanzil-uthmani.txt": {
+   "url": "https://raw.githubusercontent.com/rzrizaldy/quran-turn/main/data/quran-uthmani.txt",
+   "sha256": "6933e133dd56db778c801bf738848454e43648105a151e8d84d86a7cae39ec5f"
+  },
+  "tanzil-uthmani.sums": {
+   "url": "https://raw.githubusercontent.com/rzrizaldy/quran-turn/main/data/SHA256SUMS",
+   "sha256": "29b6f94c73ade71203256fb754306e718990033e6df888d5cee91059ccd8ea2a"
+  },
+  "quran-data.js": {
+   "url": "https://raw.githubusercontent.com/rzrizaldy/quran-turn/main/data/quran-data.js",
+   "sha256": "9e9930c592aaa34b5c7a79ff4e99ffdc782263a266090bfe2c49e4ed4bac4ca4"
+  },
+  "tanzil-plain.txt": {
+   "url": "https://raw.githubusercontent.com/iptvchecker/content-tanzil/main/tanzil-uthmani-1.1.txt",
+   "sha256": "ac0724796cbbda0f4801470fbbd11d0f3c5802067bae0493466d0128b0c667af"
+  },
+  "tanzil-plain.sums": {
+   "url": "https://raw.githubusercontent.com/iptvchecker/content-tanzil/main/CHECKSUMS.sha256",
+   "sha256": "d761ed68484f4fbf35fe5da4ec4697f4380129b71715ddfa4c9c5211d1f2b0cb"
+  },
+  "morphology.txt": {
+   "url": "https://raw.githubusercontent.com/mustafa0x/quran-morphology/master/quran-morphology.txt",
+   "sha256": "742bfac59941b2cb09736d5b7aae694af50792261fb8450cbf6afafcc340645f"
+  },
+  "basmeih-check.json": {
+   "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/msa-abdullahmuhamma.json",
+   "sha256": "913104ac93da9d15dcc52f092aa2b39f4aacffefa6d02885ee7dc8b59a3f8e20"
+  },
+  "sahih-check.json": {
+   "url": "https://raw.githubusercontent.com/fawazahmed0/quran-api/1/editions/eng-ummmuhammad.json",
+   "sha256": "5ac5aab3e152dd76b615d8748e2198c428f88cd3bd19d240b3e8feb89de6f28c"
+  },
+  "wbw.tgz": {
+   "url": "https://registry.npmjs.org/@kmaslesa/holy-quran-word-by-word-full-data/-/holy-quran-word-by-word-full-data-1.0.6.tgz",
+   "sha256": "75c7c50085898599b710c072c1b480f3092240236f0a62ee5e18c5e1552ec9f2"
+  },
+  "wbw.registry.json": {
+   "url": "https://registry.npmjs.org/@kmaslesa/holy-quran-word-by-word-full-data/1.0.6",
+   "sha256": "7efea7e0ff2b550ca4f902ab2372582955c56ae1571c9e3d90418e0a39885fb9"
+  },
+  "kfgqpc.tgz": {
+   "url": "https://registry.npmjs.org/@quran.ws/text/-/text-0.1.1.tgz",
+   "sha256": "04ac2773e38f8d2edfe831a9a16aff472b6bfdb842743a4791d2d4ef19c2e8c6"
+  },
+  "kfgqpc.registry.json": {
+   "url": "https://registry.npmjs.org/@quran.ws/text/0.1.1",
+   "sha256": "f2794dc2e93360aa43fc2eb638ff5734624fb34c35956913e305546095fa8a94"
+  }
+ }
+}
